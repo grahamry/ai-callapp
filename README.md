@@ -55,7 +55,7 @@ APP需要自行打包，将`app\pages\index\index.vue`内的地址改成编译�
 
 ## 🤝 合作
 
-- 微信联系：good7341
+- 微信联系：nqbt45182
 
 ## 📄 开源协议
 
@@ -67,4 +67,3 @@ MIT License
 ## 系统化智能外呼平台
 
 
-https://www.gitpp.com/it-xiaozi/ai-waihu
